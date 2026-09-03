@@ -1,0 +1,7 @@
+Bandung,28275000	
+Jakarta,48305000	
+Makassar,50140000	
+Medan,35970000	
+Semarang,32230000	
+Surabaya,42735000	
+Yogyakarta,40270000	

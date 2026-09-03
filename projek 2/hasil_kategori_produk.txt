@@ -1,0 +1,5 @@
+Elektronik,314	
+Fashion,355	
+Kesehatan,247	
+Perabot,339	
+Sembako,396	
