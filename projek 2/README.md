@@ -200,14 +200,3 @@ cat penjualan_produk.txt | python3 mapper_rata_kategori.py | sort | python3 redu
 Laporan lengkap projek tersedia pada file [`017_018_039_048.pdf`](017_018_039_048.pdf).
 
 ---
-
-## 👥 Anggota Kelompok
-
-| NIM | Anggota |
-|-----|---------|
-| 017 | Anggota 1 |
-| 018 | Anggota 2 |
-| 039 | Anggota 3 |
-| 048 | Anggota 4 |
-
-> *Silakan update nama anggota kelompok di tabel di atas.*
