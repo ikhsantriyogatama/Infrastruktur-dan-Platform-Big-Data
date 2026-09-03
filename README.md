@@ -8,7 +8,7 @@ Analisis segmentasi pelanggan berbasis clustering pada dataset transaksi retail 
 Proyek ini merupakan bagian dari mata kuliah **Infrastruktur dan Platform Big Data** yang bertujuan untuk membangun pipeline analisis data end-to-end: mulai dari Exploratory Data Analysis (EDA), preprocessing, feature engineering, hingga pemodelan clustering. Fokus utama adalah melakukan **segmentasi pelanggan** berdasarkan pola transaksi retail untuk mengidentifikasi kelompok pelanggan dengan karakteristik serupa.
 
 * **Dataset:** Retail Transactions Dataset (2.537 transaksi, 16 fitur)
-* **Sumber Data:** [Google Drive](https://drive.google.com/uc?id=1gnLO9qvEPqv1uBt1928AcsCmdvzqjC5m)
+* **Sumber Data:** Kaggle
 * **Metode Analisis:** K-Means, DBSCAN, Agglomerative (Hierarchical) Clustering
 
 ---
