@@ -1,11 +1,4 @@
 # 📊 Projek 3 — Analisis Data Penjualan Produk dengan Hadoop MapReduce
-
-> **Mata Kuliah:** Infrastruktur dan Platform Big Data  
-> **Semester:** 4  
-> **Kelompok:** 017, 018, 039, 048
-
----
-
 ## 📝 Deskripsi Projek
 
 Projek ini mengimplementasikan paradigma **MapReduce** untuk menganalisis dataset penjualan produk menggunakan **Hadoop Streaming**. Data penjualan yang berjumlah 278 transaksi diproses melalui tiga job MapReduce yang berbeda untuk menghasilkan insight bisnis berupa:
